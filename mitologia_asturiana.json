@@ -1,0 +1,194 @@
+{
+    "titulo": "Seres de la mitología asturiana",
+    "region": "Asturies",
+    "seres": [
+        {
+            "nombre": "Xana",
+            "tipo": "Ser mitológico",
+            "descripcion": "Ser femenino asociado a fuentes, ríos y aguas cristalinas.",
+            "lugares": [
+                "Fuentes",
+                "Ríos",
+                "Cuevas"
+            ],
+            "caracteristicas": [
+                "Belleza",
+                "Magia",
+                "Tesoro"
+            ],
+            "peligrosidad": 2,
+            "apareceDeNoche": true,
+            "leyenda": {
+                "titulo": "Las xanas de las fuentes",
+                "epoca": "Noche de San Xuan",
+                "elementos": [
+                    "Fuente",
+                    "Tesoro",
+                    "Agua"
+                ]
+            }
+        },
+        {
+            "nombre": "Nuberu",
+            "tipo": "Ser mitológico",
+            "descripcion": "Ser relacionado con las nubes, las tormentas y el tiempo atmosférico.",
+            "lugares": [
+                "Montañas",
+                "Nubes",
+                "Cumbres"
+            ],
+            "caracteristicas": [
+                "Tormentas",
+                "Rayos",
+                "Lluvia"
+            ],
+            "peligrosidad": 4,
+            "apareceDeNoche": true,
+            "leyenda": {
+                "titulo": "El señor de las tormentas",
+                "epoca": "Durante las tormentas",
+                "elementos": [
+                    "Nubes",
+                    "Rayos",
+                    "Lluvia"
+                ]
+            }
+        },
+        {
+            "nombre": "Busgosu",
+            "tipo": "Ser mitológico",
+            "descripcion": "Criatura relacionada con los bosques y protectora de la naturaleza.",
+            "lugares": [
+                "Bosques",
+                "Montañas",
+                "Cuevas"
+            ],
+            "caracteristicas": [
+                "Naturaleza",
+                "Bosque",
+                "Protección"
+            ],
+            "peligrosidad": 3,
+            "apareceDeNoche": true,
+            "leyenda": {
+                "titulo": "El guardián del bosque",
+                "epoca": "Todo el año",
+                "elementos": [
+                    "Bosque",
+                    "Animales",
+                    "Naturaleza"
+                ]
+            }
+        },
+        {
+            "nombre": "Cuélebre",
+            "tipo": "Ser mitológico",
+            "descripcion": "Ser con forma de gran serpiente o dragón que suele custodiar tesoros.",
+            "lugares": [
+                "Cuevas",
+                "Montañas",
+                "Bosques"
+            ],
+            "caracteristicas": [
+                "Dragón",
+                "Tesoro",
+                "Escamas"
+            ],
+            "peligrosidad": 5,
+            "apareceDeNoche": true,
+            "leyenda": {
+                "titulo": "El guardián del tesoro",
+                "epoca": "Noche de San Xuan",
+                "elementos": [
+                    "Tesoro",
+                    "Cueva",
+                    "Dragón"
+                ]
+            }
+        },
+        {
+            "nombre": "Trasgu",
+            "tipo": "Ser mitológico",
+            "descripcion": "Pequeño duende doméstico conocido por sus travesuras y su carácter inquieto.",
+            "lugares": [
+                "Casas",
+                "Graneros",
+                "Aldeas"
+            ],
+            "caracteristicas": [
+                "Travesuras",
+                "Duende",
+                "Hogar"
+            ],
+            "peligrosidad": 1,
+            "apareceDeNoche": true,
+            "leyenda": {
+                "titulo": "El duende de la casa",
+                "epoca": "Durante la noche",
+                "elementos": [
+                    "Casa",
+                    "Travesuras",
+                    "Hogar"
+                ]
+            }
+        },
+        {
+            "nombre": "Guaxa",
+            "tipo": "Ser mitológico",
+            "descripcion": "Figura relacionada con relatos tradicionales sobre una anciana misteriosa y peligrosa.",
+            "lugares": [
+                "Aldeas",
+                "Casas",
+                "Caminos"
+            ],
+            "caracteristicas": [
+                "Anciana",
+                "Misterio",
+                "Peligro"
+            ],
+            "peligrosidad": 5,
+            "apareceDeNoche": true,
+            "leyenda": {
+                "titulo": "La anciana misteriosa",
+                "epoca": "Durante la noche",
+                "elementos": [
+                    "Anciana",
+                    "Noche",
+                    "Misterio"
+                ]
+            }
+        },
+        {
+            "nombre": "Mouro",
+            "tipo": "Ser mitológico",
+            "descripcion": "Seres legendarios que, según la tradición, habitaban Asturias desde tiempos remotos y vivían bajo tierra custodiando tesoros.",
+            "lugares": [
+                "Cuevas",
+                "Minas",
+                "Castros",
+                "Dólmenes",
+                "Castillos"
+            ],
+            "caracteristicas": [
+                "Fuerza",
+                "Orfebrería",
+                "Metalurgia",
+                "Tesoro",
+                "Vida subterránea"
+            ],
+            "peligrosidad": 3,
+            "apareceDeNoche": true,
+            "leyenda": {
+                "titulo": "Los Mouros y los tesoros ocultos",
+                "epoca": "Desde tiempos remotos",
+                "elementos": [
+                    "Tesoro",
+                    "Oro",
+                    "Minas",
+                    "Dólmenes",
+                    "Castros"
+                ]
+            }
+        }
+    ]
+}

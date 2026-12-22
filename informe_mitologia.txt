@@ -1,0 +1,99 @@
+
+----Seres de la mitología asturiana----
+Región: Asturies
+Número de seres mitológicos: 7
+Nombre de todos los seres:
+ ->Xana
+ ->Nuberu
+ ->Busgosu
+ ->Cuélebre
+ ->Trasgu
+ ->Guaxa
+ ->Mouro
+----Datos de todos los seres----
+ ->Xana: Ser femenino asociado a fuentes, ríos y aguas cristalinas.
+ ->Nuberu: Ser relacionado con las nubes, las tormentas y el tiempo atmosférico.
+ ->Busgosu: Criatura relacionada con los bosques y protectora de la naturaleza.
+ ->Cuélebre: Ser con forma de gran serpiente o dragón que suele custodiar tesoros.
+ ->Trasgu: Pequeño duende doméstico conocido por sus travesuras y su carácter inquieto.
+ ->Guaxa: Figura relacionada con relatos tradicionales sobre una anciana misteriosa y peligrosa.
+ ->Mouro: Seres legendarios que, según la tradición, habitaban Asturias desde tiempos remotos y vivían bajo tierra custodiando tesoros.
+----Lugares de todos los seres----
+ ->Xana: 3
+ ->Nuberu: 3
+ ->Busgosu: 3
+ ->Cuélebre: 3
+ ->Trasgu: 3
+ ->Guaxa: 3
+ ->Mouro: 5
+Carcaterísticas del Cuélebre: Dragón, Tesoro, Escamas.
+Seres relacionados con los bosques: Busgosu, Cuélebre.
+Seres relacionados con cuevas: 
+ -Xana: Fuente, Tesoro, Agua
+ -Busgosu: Bosque, Animales, Naturaleza
+ -Cuélebre: Tesoro, Cueva, Dragón
+ -Mouro: Tesoro, Oro, Minas, Dólmenes, Castros
+Los seres con mayor nivel de peligrosidad son Cuélebre y Guaxa con un nivel 5 de peligrosidad.
+El ser con el menor nivel de peligrosidad es Trasgu con un nivel 1 de peligrosidad.
+La media de peligrosidad de todos los seres es: 3.2857142857142856.
+Hay un total de 3 seres con una peligrosidad igual o superior a 4.
+Los seres con Tesoro entre sus características son; Xana, Cuélebre, Mouro.
+El ser con Rayos entre sus características son; Nuberu.
+----Datos de las leyendas----
+ Nombre: Xana
+ Leyenda: Las xanas de las fuentes
+ Época: Noche de San Xuan
+
+ Nombre: Nuberu
+ Leyenda: El señor de las tormentas
+ Época: Durante las tormentas
+
+ Nombre: Busgosu
+ Leyenda: El guardián del bosque
+ Época: Todo el año
+
+ Nombre: Cuélebre
+ Leyenda: El guardián del tesoro
+ Época: Noche de San Xuan
+
+ Nombre: Trasgu
+ Leyenda: El duende de la casa
+ Época: Durante la noche
+
+ Nombre: Guaxa
+ Leyenda: La anciana misteriosa
+ Época: Durante la noche
+
+ Nombre: Mouro
+ Leyenda: Los Mouros y los tesoros ocultos
+ Época: Desde tiempos remotos
+
+Los seres con leyenda relacionada con la Noche de San Xuan son; Xana y Cuélebre.
+Elementos de todas las leyendas: Fuente, Tesoro, Agua, Nubes, Rayos, Lluvia, Bosque, Animales, Naturaleza, Cueva, Dragón, Casa, Travesuras, Hogar, Anciana, Noche, Misterio, Oro, Minas, Dólmenes, Castros.
+---------Mouro---------
+ -Descripción: Seres legendarios que, según la tradición, habitaban Asturias desde tiempos remotos y vivían bajo tierra custodiando tesoros.
+ -Lugares relacionados: Cuevas, Minas, Castros, Dólmenes, Castillos.
+ -Características: Fuerza, Orfebrería, Metalurgia, Tesoro, Vida subterránea.
+ -Nivel de peligrosidad: 3.
+ -Si aparece de noche.
+ -Nombre de su leyendad: Los Mouros y los tesoros ocultos.
+ -Época de la leyenda: Desde tiempos remotos.
+ -Elementos de la leyenda: Tesoro, Oro, Minas, Dólmenes, Castros.
+---------Nuberu---------
+ -Descripción: Ser relacionado con las nubes, las tormentas y el tiempo atmosférico.
+ -Lugares relacionados: Montañas, Nubes, Cumbres.
+ -Características: Tormentas, Rayos, Lluvia.
+ -Nivel de peligrosidad: 4.
+ -Si aparece de noche.
+ -Nombre de su leyendad: El señor de las tormentas.
+ -Época de la leyenda: Durante las tormentas.
+ -Elementos de la leyenda: Nubes, Rayos, Lluvia.
+---------Xana---------
+ -Descripción: Ser femenino asociado a fuentes, ríos y aguas cristalinas.
+ -Lugares relacionados: Fuentes, Ríos, Cuevas.
+ -Características: Belleza, Magia, Tesoro.
+ -Nivel de peligrosidad: 2.
+ -Si aparece de noche.
+ -Nombre de su leyendad: Las xanas de las fuentes.
+ -Época de la leyenda: Noche de San Xuan.
+ -Elementos de la leyenda: Fuente, Tesoro, Agua.
